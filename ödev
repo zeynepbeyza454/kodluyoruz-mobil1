@@ -1,0 +1,34 @@
+void main() {
+  int sayi=23;
+  String cumle="kod yaziyorum";
+  double sayi2= 2.4;
+  bool soru= true;
+  dynamic deger= "dinamikDeğer";
+  String harf='a';
+  
+  print("$sayi");
+  print("$cumle");
+  print("$sayi2");
+  print("$soru");
+  print("$deger");
+  print("$harf");
+  
+  var cumleYeni="kodYaziyorum";
+  print("(camelCase):$cumleYeni");
+  
+  
+  var cumle_yeni="kod_yaziyorum";
+  print("(snake_case):$cumle_yeni");
+  
+  
+  var DinamikDeger="DinamikDeğer";
+  print("(PascalCase):$DinamikDeger");
+  
+  String ad1='Zeynep';
+  String ad2='Beyza';
+  String soyad='Baran';
+  int yas=22;
+  bool resit= true;
+  
+  print("Ben $ad1 $ad2 $soyad ,$yas yaşındayım. reşitlik : $resit");
+}
